@@ -1,0 +1,43 @@
+body {
+  background: #fafafa;
+  color: rgb(4, 4, 4);
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: #f6e601;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #e41a1a;
+  width: 320px;
+  text-align: center;
+}
+
+button {
+  background: #f32e2e;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+button:hover{
+  background-color: blue;
+}
+.option {
+  background: #ffffff;
+  padding: 8px;
+  border-radius: 5px;
+  margin: 5px 0;
+  cursor: pointer;
+}
+
+.correct { background: rgb(31, 248, 31); }
+.wrong { background: red; }
+.unanswered { background: rgb(12, 150, 236); }
+.hide { display: none; }
